@@ -41,7 +41,7 @@ pub const PROJECTS: &[Project] = &[
     Project {
         title: "AIS - Cloud API Integration Suite",
         description: "API Gateway with programmatic layer and unified auth",
-        techs: &["Go", "Ruby", "Podman"],
+        techs: &["Go", "Ruby", "Podman", "Redis", "Ollama"],
         categories: &["Networking", "Tools"],
         github: Some("https://github.com/harishtpj/AIS"),
         gitlab: None,
@@ -73,6 +73,16 @@ pub const PROJECTS: &[Project] = &[
         github: Some("https://github.com/harishtpj/ResumeCanvas"),
         gitlab: None,
         live: Some("https://resumecanvas-9sjc.onrender.com/"),
+        icon: "Web",
+    },
+    Project {
+        title: "CodeBench",
+        description: "A safe and secure Remote Runtime Execution Environment (i.e., Online Judge) for C.",
+        techs: &["Python", "FastAPI", "PostgreSQL", "Docker", "Redis"],
+        categories: &["Web Development", "Tools"],
+        github: Some("https://github.com/harishtpj/CodeBench"),
+        gitlab: None,
+        live: Some("http://20.198.2.154/"),
         icon: "Web",
     },
     Project {
@@ -293,7 +303,7 @@ pub const PROJECTS: &[Project] = &[
     Project {
         title: "Devfolio",
         description: "My personal portfolio website showcasing projects and skills.",
-        techs: &["React", "TypeScript", "TailwindCSS"],
+        techs: &["Rust", "Leptos", "TailwindCSS"],
         categories: &["Web Development"],
         github: Some("https://github.com/harishtpj/devfolio"),
         gitlab: None,

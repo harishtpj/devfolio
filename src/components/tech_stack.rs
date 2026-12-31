@@ -9,7 +9,7 @@ pub fn TechStack() -> impl IntoView {
     let groups = [
         (
             "Core Languages",
-            &["C", "C++", "Python", "Java", "Go", "Rust"][..],
+            &["C", "C++", "Python", "Ruby", "Java", "Go", "Rust"][..],
         ),
         (
             "Web Development",
@@ -22,11 +22,14 @@ pub fn TechStack() -> impl IntoView {
                 "REST APIs",
                 "Vue",
                 "React",
+                "Leptos",
             ][..],
         ),
         (
             "Web Frameworks",
-            &["Django", "Rails", "Laravel", "Flask", "FastAPI", "Sinatra"][..],
+            &[
+                "Rails", "Django", "Laravel", "Flask", "FastAPI", "Sinatra", "Phoenix",
+            ][..],
         ),
         ("App Development", &["Kotlin", "C#"][..]),
         (
@@ -39,11 +42,14 @@ pub fn TechStack() -> impl IntoView {
                 "MongoDB",
                 "Redis",
                 "Neo4j",
+                "Db2",
             ][..],
         ),
         (
             "Systems & Hardware",
-            &["Assembly", "Arduino", "Microbit", "ESP32", "Linux"][..],
+            &[
+                "Assembly", "Arduino", "Microbit", "ESP32", "8051 μC", "Linux",
+            ][..],
         ),
         (
             "AI & Machine Learning",
@@ -60,12 +66,22 @@ pub fn TechStack() -> impl IntoView {
         ),
         (
             "Tools & Platforms",
-            &["Git", "GitHub", "Docker", "Podman", "AWS", "VMware"][..],
+            &[
+                "Git",
+                "GitHub",
+                "GitLab",
+                "Docker",
+                "Podman",
+                "AWS",
+                "VMware",
+                "VirtualBox",
+                "Vagrant",
+                "Ansible",
+                "Terraform",
+                "Tailscale",
+            ][..],
         ),
-        (
-            "Scripting & Automation",
-            &["Ruby", "Perl", "Lua", "Bash"][..],
-        ),
+        ("Scripting & Automation", &["Perl", "Lua", "Bash"][..]),
         (
             "Functional Programming",
             &["Haskell", "Erlang", "Elixir", "Prolog", "LISP"][..],
