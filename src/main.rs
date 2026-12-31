@@ -9,6 +9,7 @@ use components::{
     Footer,
     Hero,
     Navbar,
+    PatentsResearch,
     Projects,
     SocialLinks,
     TechStack,
@@ -25,6 +26,7 @@ fn App() -> impl IntoView {
                 <About />
                 <TechStack />
                 <Projects />
+                <PatentsResearch />
                 // <Experience />
                 <Certifications />
                 <Education />

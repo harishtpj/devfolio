@@ -16,6 +16,7 @@ pub fn Navbar() -> impl IntoView {
         ("#skills", "Skills"),
         ("#projects", "Projects"),
         // ("#experience", "Experience"),
+        ("#patents-research", "Patents & Research"),
         ("#certifications", "Certifications"),
         ("#education", "Education"),
         ("#contact", "Contact"),

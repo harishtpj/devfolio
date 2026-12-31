@@ -8,11 +8,11 @@ fn tech_icon(name: &str) -> (icondata::Icon, &'static str) {
         RiRobot2UserFacesLine, SiAdafruit, SiAnsible, SiArduino, SiC, SiClojure, SiCplusplus,
         SiCss, SiDaisyui, SiDelphi, SiDjango, SiDocker, SiElixir, SiErlang, SiEspressif, SiFastapi,
         SiFlask, SiFortran, SiGit, SiGithub, SiGitlab, SiGnubash, SiGo, SiHaskell, SiHtml5,
-        SiJavascript, SiJulia, SiKeras, SiKotlin, SiLangchain, SiLaravel, SiLeptos, SiLighthouse,
-        SiLinux, SiLua, SiMicrobit, SiMongodb, SiMysql, SiNeo4j, SiNumpy, SiOctave, SiPandas,
-        SiPerl, SiPhoenixframework, SiPhp, SiPodman, SiPostgresql, SiPython, SiPytorch, SiQiskit,
-        SiReact, SiRedis, SiRuby, SiRubyonrails, SiRubysinatra, SiRust, SiScikitlearn, SiSqlite,
-        SiTailscale, SiTailwindcss, SiTensorflow, SiTerraform, SiTidyverse, SiTypescript,
+        SiJavascript, SiJulia, SiKeras, SiKotlin, SiKubernetes, SiLangchain, SiLaravel, SiLeptos,
+        SiLighthouse, SiLinux, SiLua, SiMicrobit, SiMongodb, SiMysql, SiNeo4j, SiNumpy, SiOctave,
+        SiPandas, SiPerl, SiPhoenixframework, SiPhp, SiPodman, SiPostgresql, SiPython, SiPytorch,
+        SiQiskit, SiReact, SiRedis, SiRuby, SiRubyonrails, SiRubysinatra, SiRust, SiScikitlearn,
+        SiSqlite, SiTailscale, SiTailwindcss, SiTensorflow, SiTerraform, SiTidyverse, SiTypescript,
         SiVagrant, SiVirtualbox, SiVmware, SiVuedotjs, TbBrandCSharpOutline,
     };
 
@@ -99,6 +99,7 @@ fn tech_icon(name: &str) -> (icondata::Icon, &'static str) {
         "8051 μC" => (LuMicrochip, "#2B2728"),
         "Leptos" => (SiLeptos, "#EF3939"),
         "DaisyUI" => (SiDaisyui, "#1AD1A5"),
+        "Kubernetes" => (SiKubernetes, "#326CE5"),
         _ => (FaCodeSolid, "#6B7280"),
     }
 }

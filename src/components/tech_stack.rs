@@ -72,6 +72,7 @@ pub fn TechStack() -> impl IntoView {
                 "GitLab",
                 "Docker",
                 "Podman",
+                "Kubernetes",
                 "AWS",
                 "VMware",
                 "VirtualBox",
